@@ -1,0 +1,2 @@
+command: /Users/peiyu_zhi/venvs/mi-tta/bin/python -c 'from pathlib import Path; import sys; Path(sys.argv[1]).joinpath("metrics.json").write_text("{\"smoke\": true}\n")' "{OUT}"
+seed: 20260906

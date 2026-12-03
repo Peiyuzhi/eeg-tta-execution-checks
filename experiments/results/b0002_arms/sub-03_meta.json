@@ -1,0 +1,92 @@
+{
+  "subject": 3,
+  "source_run": "src-bcic2a_loso_2023-12-04_14-40-57",
+  "pooled_reference_sha256": "4133527738c7140a7bfb7017d3137ec0de2b8f9866c4311abe94356038c5a941",
+  "n_per_session": 72,
+  "arms": {
+    "normal": {
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "records": "normal_sub-03.jsonl",
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "probability_digest": "16304de83603065febc6e7ddaa4ca2b4470481fcbd78148723b5a8348ada15a7",
+      "seconds": 15.52000093460083,
+      "model_digest": "22ccd9b7063f09f0d1f872ec239695f83d7f723a721f98904202a1bffe3778e0"
+    },
+    "pooled": {
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "records": "pooled_sub-03.jsonl",
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "probability_digest": "8876f039a9faaca17fac7d2c63b8e84c39e1c5d4421403c0288ef358e9259c29",
+      "seconds": 22.083653926849365,
+      "model_digest": "22ccd9b7063f09f0d1f872ec239695f83d7f723a721f98904202a1bffe3778e0"
+    },
+    "no_reset": {
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "records": "no_reset_sub-03.jsonl",
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "probability_digest": "b7eca7f313262a3de778afd99231a0f0bdc7890b78e6845de395fb3ade43eb1f",
+      "seconds": 14.060853958129883,
+      "model_digest": "22ccd9b7063f09f0d1f872ec239695f83d7f723a721f98904202a1bffe3778e0"
+    },
+    "observe_first": {
+      "declared_contract": {
+        "budget": "P1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "records": "observe_first_sub-03.jsonl",
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "probability_digest": "16304de83603065febc6e7ddaa4ca2b4470481fcbd78148723b5a8348ada15a7",
+      "seconds": 21.449249029159546,
+      "model_digest": "22ccd9b7063f09f0d1f872ec239695f83d7f723a721f98904202a1bffe3778e0"
+    },
+    "partial_reset": {
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "records": "partial_reset_sub-03.jsonl",
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "probability_digest": "795e328da3c8e86ff6d142b37475c6e59c85e1995afa44d4d15b8049210f09f9",
+      "seconds": 34.81500005722046,
+      "model_digest": "22ccd9b7063f09f0d1f872ec239695f83d7f723a721f98904202a1bffe3778e0"
+    },
+    "identity": {
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "records": "identity_sub-03.jsonl",
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 119,
+      "probability_digest": "decff6982b08a9fb4f9c22fa8cf92f85fb582f4943e231fe17212c558677e2e7",
+      "seconds": 23.145443201065063,
+      "model_digest": "22ccd9b7063f09f0d1f872ec239695f83d7f723a721f98904202a1bffe3778e0"
+    }
+  }
+}

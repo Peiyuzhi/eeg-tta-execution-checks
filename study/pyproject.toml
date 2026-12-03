@@ -1,0 +1,52 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mi-tta-audit"
+version = "0.1.0"
+description = "Leakage-safe prequential audit pilot for cross-subject motor-imagery TTA."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "joblib==1.5.3",
+  "mne==1.12.1",
+  "moabb==1.5.0",
+  "numpy==2.5.1",
+  "pandas==3.0.3",
+  "pyriemann==0.12",
+  "scikit-learn==1.9.0",
+  "scipy==1.18.0",
+]
+
+[project.scripts]
+mi-tta-audit = "mi_tta_audit.cli:main"
+
+[dependency-groups]
+dev = [
+  "pytest==9.1.1",
+  "ruff==0.15.21",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mi_tta_audit"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers"
+testpaths = ["tests"]
+# 2026-07-26：本机上有后台进程会把 .venv 里的 *.pth 反复标成 macOS UF_HIDDEN，
+# 而 CPython 的 site.addpackage() 对隐藏 .pth 静默跳过 ⇒ editable 安装时灵时不灵。
+# 这一行让 pytest 自己把 src 放上 sys.path，不再依赖 .pth 是否生效。
+# 直接跑 CLI 时用 `PYTHONPATH=src .venv/bin/python -m mi_tta_audit.cli …`。
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "RUF"]
+# 2026-07-26：本仓库从这一版起有中文注释/文档串，RUF001-003 会把每一个中文全角标点
+# 报成 "ambiguous unicode"。66 条纯噪声会淹掉真信号（本次就差点埋掉一条 F821），故只关这三条。
+ignore = ["RUF001", "RUF002", "RUF003"]
+

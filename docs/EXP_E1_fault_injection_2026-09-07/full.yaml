@@ -1,0 +1,2 @@
+command: nice -n 19 /Users/peiyu_zhi/venvs/mi-tta/bin/python '/Users/peiyu_zhi/Desktop/论文/ICASSP（2）/方向4_跨被试MI免校准TTA/paper/scripts/e1_fault_injection.py' --out "{OUT}" --subjects 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38
+seed: 20260907

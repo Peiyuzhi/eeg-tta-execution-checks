@@ -1,0 +1,35 @@
+# Cross-reference only. The historical checker code is authoritative.
+whitening_epsilon:
+  value: 1.0e-7
+  code: paper/scripts/e1_fault_injection.py#EPSILON
+  record: docs/DECLARED_CONTRACT_TTA_v2.md
+constant_output_modal_fraction:
+  value: 0.99
+  code: src/mi_tta_audit/detectors.py#CONSTANT_MODAL_FRACTION
+  record: docs/PLAN_A_checker_v2.md
+degeneracy_recall_floor:
+  value: 0.10
+  code: paper/scripts/e1_fault_injection.py#evaluate
+  record: docs/PLAN_A_checker_v2.md
+reference_deviation_relative_error:
+  value: 1.0e-8
+  code: validation/disk_audit.py#run
+  record: validation/experiments/results/r0004_disk_audit/metrics.json
+numerical_collapse_condition_number:
+  value: 1.0e+12
+  code: src/mi_tta_audit/detectors.py#COLLAPSE_CONDITION_NUMBER
+  record: evidence/grid/replication_eegmmidb_full_2026-07-27.json
+numerical_collapse_floor_hit_rate:
+  value: 0.0
+  code: src/mi_tta_audit/detectors.py#COLLAPSE_FLOOR_HIT_RATE
+  record: evidence/grid/replication_eegmmidb_full_2026-07-27.json
+constant_fingerprint_kappa_atol:
+  value: 1.0e-12
+  code: src/mi_tta_audit/detectors.py#KAPPA_ZERO_ATOL
+  record: src/mi_tta_audit/detectors.py#DECISION_LOG
+constant_fingerprint_macro_f1_atol:
+  value: 1.0e-9
+  code: src/mi_tta_audit/detectors.py#MACRO_F1_ATOL
+  record: src/mi_tta_audit/detectors.py#DECISION_LOG
+# v2 reference and reset digests use exact string equality. Its ordering rule
+# compares event positions and the declared budget. Neither uses a float threshold.

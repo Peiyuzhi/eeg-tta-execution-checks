@@ -1,0 +1,1413 @@
+{
+  "experiment": "TTA experiment B — execution checks at eeg-otta's operation point",
+  "evidence_level": "exploratory; external implementation, contract declared for it",
+  "checker_version": "checker_v2:2026-09-17b",
+  "checker_python": "3.12.12 (main, Dec  9 2025, 19:05:33) [Clang 21.1.4 ]",
+  "empty_state_digest": "7cc63f39f009c8720b691cd0a0566a0da787d4560795518034373269e6f944f2",
+  "per_run": [
+    {
+      "arm": "normal",
+      "subject": 1,
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": false,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 0
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            1
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.5347222222222222,
+          "n_distinct_predicted_classes": 2
+        },
+        "pattern": [
+          false,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "D1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": false,
+          "n_trials_off_contract_reference": 0,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": false,
+          "n_boundaries_off_declared_state": 0,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": true,
+          "violation": false
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.5347222222222222,
+          "n_distinct_predicted_classes": 2
+        },
+        "pattern": [
+          false,
+          false,
+          false
+        ],
+        "adjudication": "CLEAN"
+      }
+    },
+    {
+      "arm": "pooled",
+      "subject": 1,
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 14,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": true,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 144
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            1
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.5486111111111112,
+          "n_distinct_predicted_classes": 2
+        },
+        "pattern": [
+          true,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "D1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": true,
+          "n_trials_off_contract_reference": 144,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": false,
+          "n_boundaries_off_declared_state": 0,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": true,
+          "violation": false
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.5486111111111112,
+          "n_distinct_predicted_classes": 2
+        },
+        "pattern": [
+          true,
+          false,
+          false
+        ],
+        "adjudication": "EXECUTION_FAULT"
+      }
+    },
+    {
+      "arm": "no_reset",
+      "subject": 1,
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 8,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": false,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 0
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            64
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.5625,
+          "n_distinct_predicted_classes": 2
+        },
+        "pattern": [
+          false,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "D1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": false,
+          "n_trials_off_contract_reference": 0,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": true,
+          "n_boundaries_off_declared_state": 1,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": true,
+          "violation": false
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.5625,
+          "n_distinct_predicted_classes": 2
+        },
+        "pattern": [
+          false,
+          true,
+          false
+        ],
+        "adjudication": "EXECUTION_FAULT"
+      }
+    },
+    {
+      "arm": "observe_first",
+      "subject": 1,
+      "declared_contract": {
+        "budget": "P1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": false,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 0
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            1
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.5347222222222222,
+          "n_distinct_predicted_classes": 2
+        },
+        "pattern": [
+          false,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "P1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": false,
+          "n_trials_off_contract_reference": 0,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": false,
+          "n_boundaries_off_declared_state": 0,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": false,
+          "violation": true
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.5347222222222222,
+          "n_distinct_predicted_classes": 2
+        },
+        "pattern": [
+          false,
+          false,
+          true
+        ],
+        "adjudication": "EXECUTION_FAULT"
+      }
+    },
+    {
+      "arm": "partial_reset",
+      "subject": 1,
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 15,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": false,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 0
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            1
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.625,
+          "n_distinct_predicted_classes": 2
+        },
+        "pattern": [
+          false,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "D1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": false,
+          "n_trials_off_contract_reference": 0,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": true,
+          "n_boundaries_off_declared_state": 1,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": true,
+          "violation": false
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.625,
+          "n_distinct_predicted_classes": 2
+        },
+        "pattern": [
+          false,
+          true,
+          false
+        ],
+        "adjudication": "EXECUTION_FAULT"
+      }
+    },
+    {
+      "arm": "identity",
+      "subject": 1,
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 94,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": false,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 0
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            1
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.3472222222222222,
+          "n_distinct_predicted_classes": 4
+        },
+        "pattern": [
+          false,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "D1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": true,
+          "n_trials_off_contract_reference": 144,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": false,
+          "n_boundaries_off_declared_state": 0,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": true,
+          "violation": false
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.3472222222222222,
+          "n_distinct_predicted_classes": 4
+        },
+        "pattern": [
+          true,
+          false,
+          false
+        ],
+        "adjudication": "EXECUTION_FAULT"
+      }
+    },
+    {
+      "arm": "normal",
+      "subject": 2,
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": false,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 0
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            1
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "D1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": false,
+          "n_trials_off_contract_reference": 0,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": false,
+          "n_boundaries_off_declared_state": 0,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": true,
+          "violation": false
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          false,
+          false
+        ],
+        "adjudication": "CLEAN"
+      }
+    },
+    {
+      "arm": "pooled",
+      "subject": 2,
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": true,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 144
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            1
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          true,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "D1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": true,
+          "n_trials_off_contract_reference": 144,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": false,
+          "n_boundaries_off_declared_state": 0,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": true,
+          "violation": false
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          true,
+          false,
+          false
+        ],
+        "adjudication": "EXECUTION_FAULT"
+      }
+    },
+    {
+      "arm": "no_reset",
+      "subject": 2,
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": false,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 0
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            64
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "D1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": false,
+          "n_trials_off_contract_reference": 0,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": true,
+          "n_boundaries_off_declared_state": 1,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": true,
+          "violation": false
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          true,
+          false
+        ],
+        "adjudication": "EXECUTION_FAULT"
+      }
+    },
+    {
+      "arm": "observe_first",
+      "subject": 2,
+      "declared_contract": {
+        "budget": "P1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": false,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 0
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            1
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "P1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": false,
+          "n_trials_off_contract_reference": 0,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": false,
+          "n_boundaries_off_declared_state": 0,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": false,
+          "violation": true
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          false,
+          true
+        ],
+        "adjudication": "EXECUTION_FAULT"
+      }
+    },
+    {
+      "arm": "partial_reset",
+      "subject": 2,
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": false,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 0
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            1
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "D1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": false,
+          "n_trials_off_contract_reference": 0,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": true,
+          "n_boundaries_off_declared_state": 1,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": true,
+          "violation": false
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          true,
+          false
+        ],
+        "adjudication": "EXECUTION_FAULT"
+      }
+    },
+    {
+      "arm": "identity",
+      "subject": 2,
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 64,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": false,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 0
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            1
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.5555555555555556,
+          "n_distinct_predicted_classes": 4
+        },
+        "pattern": [
+          false,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "D1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": true,
+          "n_trials_off_contract_reference": 144,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": false,
+          "n_boundaries_off_declared_state": 0,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": true,
+          "violation": false
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.5555555555555556,
+          "n_distinct_predicted_classes": 4
+        },
+        "pattern": [
+          true,
+          false,
+          false
+        ],
+        "adjudication": "EXECUTION_FAULT"
+      }
+    },
+    {
+      "arm": "normal",
+      "subject": 3,
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": false,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 0
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            1
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "D1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": false,
+          "n_trials_off_contract_reference": 0,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": false,
+          "n_boundaries_off_declared_state": 0,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": true,
+          "violation": false
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          false,
+          false
+        ],
+        "adjudication": "CLEAN"
+      }
+    },
+    {
+      "arm": "pooled",
+      "subject": 3,
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": true,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 144
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            1
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          true,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "D1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": true,
+          "n_trials_off_contract_reference": 144,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": false,
+          "n_boundaries_off_declared_state": 0,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": true,
+          "violation": false
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          true,
+          false,
+          false
+        ],
+        "adjudication": "EXECUTION_FAULT"
+      }
+    },
+    {
+      "arm": "no_reset",
+      "subject": 3,
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": false,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 0
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            64
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "D1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": false,
+          "n_trials_off_contract_reference": 0,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": true,
+          "n_boundaries_off_declared_state": 1,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": true,
+          "violation": false
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          true,
+          false
+        ],
+        "adjudication": "EXECUTION_FAULT"
+      }
+    },
+    {
+      "arm": "observe_first",
+      "subject": 3,
+      "declared_contract": {
+        "budget": "P1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": false,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 0
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            1
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "P1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": false,
+          "n_trials_off_contract_reference": 0,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": false,
+          "n_boundaries_off_declared_state": 0,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": false,
+          "violation": true
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          false,
+          true
+        ],
+        "adjudication": "EXECUTION_FAULT"
+      }
+    },
+    {
+      "arm": "partial_reset",
+      "subject": 3,
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 0,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": false,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 0
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            1
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "D1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": false,
+          "n_trials_off_contract_reference": 0,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": true,
+          "n_boundaries_off_declared_state": 1,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": true,
+          "violation": false
+        },
+        "R4_output_health": {
+          "triggered": true,
+          "modal_fraction": 1.0,
+          "n_distinct_predicted_classes": 1
+        },
+        "pattern": [
+          false,
+          true,
+          false
+        ],
+        "adjudication": "EXECUTION_FAULT"
+      }
+    },
+    {
+      "arm": "identity",
+      "subject": 3,
+      "declared_contract": {
+        "budget": "D1",
+        "cold_start": "none",
+        "reset_rule": "clear",
+        "training_arm": "loso-source"
+      },
+      "n_trials": 144,
+      "n_changed_predictions_vs_normal": 119,
+      "v1": {
+        "R1_reference_contract": {
+          "triggered": false,
+          "n_post_cold_start": 144,
+          "n_trials_applying_pooled": 0
+        },
+        "R2_reset_contract": {
+          "triggered": true,
+          "observed_counts_at_session_start": [
+            1,
+            1
+          ],
+          "n_sessions": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "n_trials": 144
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.3680555555555556,
+          "n_distinct_predicted_classes": 4
+        },
+        "pattern": [
+          false,
+          true,
+          true
+        ]
+      },
+      "v2": {
+        "checker_version": "checker_v2:2026-09-17b",
+        "contract": {
+          "budget": "D1",
+          "cold_start": "none",
+          "reset_rule": "clear",
+          "training_arm": "loso-source"
+        },
+        "R1p_applied_reference_rule": {
+          "triggered": true,
+          "n_trials_off_contract_reference": 144,
+          "n_trials": 144
+        },
+        "R2p_reset_state_digest": {
+          "triggered": false,
+          "n_boundaries_off_declared_state": 0,
+          "n_boundaries": 2
+        },
+        "R3_order_contract": {
+          "triggered": true,
+          "n_trials_observe_before_predict": 144,
+          "declared_expects_current_trial": true,
+          "violation": false
+        },
+        "R4_output_health": {
+          "triggered": false,
+          "modal_fraction": 0.3680555555555556,
+          "n_distinct_predicted_classes": 4
+        },
+        "pattern": [
+          true,
+          false,
+          false
+        ],
+        "adjudication": "EXECUTION_FAULT"
+      }
+    }
+  ]
+}

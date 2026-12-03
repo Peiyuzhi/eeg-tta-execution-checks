@@ -1,0 +1,6 @@
+command: /Users/peiyu_zhi/venvs/mi-tta/bin/python -B -c 'import json,pathlib; print("TTA adapter smoke"); pathlib.Path("{OUT}/metrics.json").write_text(json.dumps({"smoke": True}))'
+seed: 20260916
+
+# --- adapter-local resolved ---
+resolved_command: /Users/peiyu_zhi/venvs/mi-tta/bin/python -B -c 'import json,pathlib; print("TTA adapter smoke"); pathlib.Path("/Users/peiyu_zhi/Desktop/ICASSP2027_六方向/_VALIDATION_2026-09-16/TTA/experiments/results/r0001_smoke/metrics.json").write_text(json.dumps({"smoke": True}))'
+out_dir: /Users/peiyu_zhi/Desktop/ICASSP2027_六方向/_VALIDATION_2026-09-16/TTA/experiments/results/r0001_smoke

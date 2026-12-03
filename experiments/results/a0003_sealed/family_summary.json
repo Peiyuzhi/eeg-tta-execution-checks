@@ -1,0 +1,283 @@
+{
+ "summary": {
+  "n_conditions": 16,
+  "n_runs": 48,
+  "n_fault_families": 11,
+  "n_compliant_families": 4,
+  "v1_families_detected": 5,
+  "v2_families_detected": 8,
+  "v1_families_false_alarm": 2,
+  "v2_families_false_alarm": 0,
+  "v1_fault_runs_flagged": 15,
+  "v2_fault_runs_flagged": 24,
+  "n_fault_runs": 33,
+  "v1_compliant_runs_flagged": 6,
+  "v2_compliant_runs_flagged": 0,
+  "n_compliant_runs": 15,
+  "missed_by_both": [
+   "new:foreign-trial-injection",
+   "new:repeated-observation",
+   "new:stream-omission"
+  ],
+  "new_families": [
+   "new:foreign-state-seed",
+   "new:foreign-trial-injection",
+   "new:repeated-observation",
+   "new:scaled-reference",
+   "new:stale-reference",
+   "new:stream-omission"
+  ],
+  "new_families_v2_detected": [
+   "new:foreign-state-seed",
+   "new:scaled-reference",
+   "new:stale-reference"
+  ]
+ },
+ "families": {
+  "new:scaled-reference": {
+   "group": "reference",
+   "compliant": false,
+   "conditions": 1,
+   "runs": 3,
+   "v1": 0,
+   "v2": 3,
+   "changed": [
+    17,
+    5,
+    22
+   ]
+  },
+  "faithful": {
+   "group": "compliant",
+   "compliant": true,
+   "conditions": 2,
+   "runs": 6,
+   "v1": 0,
+   "v2": 0,
+   "changed": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "known:missed-reset": {
+   "group": "boundary",
+   "compliant": false,
+   "conditions": 1,
+   "runs": 3,
+   "v1": 3,
+   "v2": 3,
+   "changed": [
+    7,
+    4,
+    6
+   ]
+  },
+  "legitimate:D1": {
+   "group": "compliant",
+   "compliant": true,
+   "conditions": 1,
+   "runs": 3,
+   "v1": 3,
+   "v2": 0,
+   "changed": [
+    6,
+    3,
+    3
+   ]
+  },
+  "new:repeated-observation": {
+   "group": "ledger",
+   "compliant": false,
+   "conditions": 1,
+   "runs": 3,
+   "v1": 0,
+   "v2": 0,
+   "changed": [
+    2,
+    0,
+    0
+   ]
+  },
+  "known:identity-reference": {
+   "group": "reference",
+   "compliant": false,
+   "conditions": 1,
+   "runs": 3,
+   "v1": 0,
+   "v2": 3,
+   "changed": [
+    24,
+    23,
+    29
+   ]
+  },
+  "new:foreign-trial-injection": {
+   "group": "ledger",
+   "compliant": false,
+   "conditions": 1,
+   "runs": 3,
+   "v1": 0,
+   "v2": 0,
+   "changed": [
+    1,
+    2,
+    1
+   ]
+  },
+  "known:partial-reset": {
+   "group": "boundary",
+   "compliant": false,
+   "conditions": 1,
+   "runs": 3,
+   "v1": 0,
+   "v2": 3,
+   "changed": [
+    19,
+    15,
+    17
+   ]
+  },
+  "legitimate:identity-cold": {
+   "group": "compliant",
+   "compliant": true,
+   "conditions": 1,
+   "runs": 3,
+   "v1": 0,
+   "v2": 0,
+   "changed": [
+    1,
+    0,
+    1
+   ]
+  },
+  "new:stale-reference": {
+   "group": "reference",
+   "compliant": false,
+   "conditions": 1,
+   "runs": 3,
+   "v1": 3,
+   "v2": 3,
+   "changed": [
+    6,
+    7,
+    3
+   ]
+  },
+  "known:pooled-substitution": {
+   "group": "reference",
+   "compliant": false,
+   "conditions": 1,
+   "runs": 3,
+   "v1": 3,
+   "v2": 3,
+   "changed": [
+    11,
+    21,
+    8
+   ]
+  },
+  "legitimate:continuous": {
+   "group": "compliant",
+   "compliant": true,
+   "conditions": 1,
+   "runs": 3,
+   "v1": 3,
+   "v2": 0,
+   "changed": [
+    7,
+    4,
+    6
+   ]
+  },
+  "new:stream-omission": {
+   "group": "ledger",
+   "compliant": false,
+   "conditions": 1,
+   "runs": 3,
+   "v1": 0,
+   "v2": 0,
+   "changed": [
+    null,
+    null,
+    null
+   ]
+  },
+  "known:observe-first": {
+   "group": "order",
+   "compliant": false,
+   "conditions": 1,
+   "runs": 3,
+   "v1": 3,
+   "v2": 3,
+   "changed": [
+    6,
+    3,
+    3
+   ]
+  },
+  "new:foreign-state-seed": {
+   "group": "boundary",
+   "compliant": false,
+   "conditions": 1,
+   "runs": 3,
+   "v1": 3,
+   "v2": 3,
+   "changed": [
+    19,
+    18,
+    15
+   ]
+  }
+ },
+ "panel_c_rows": [
+  {
+   "label": "declared-compliant",
+   "kind": "legitimate",
+   "n": 4,
+   "v1": 2,
+   "v2": 0,
+   "v1_state": "false alarm",
+   "v2_state": "correct"
+  },
+  {
+   "label": "reference substitution",
+   "kind": "fault",
+   "n": 4,
+   "v1": 2,
+   "v2": 4,
+   "v1_state": "miss",
+   "v2_state": "correct"
+  },
+  {
+   "label": "boundary state",
+   "kind": "fault",
+   "n": 3,
+   "v1": 2,
+   "v2": 3,
+   "v1_state": "miss",
+   "v2_state": "correct"
+  },
+  {
+   "label": "event order",
+   "kind": "fault",
+   "n": 1,
+   "v1": 1,
+   "v2": 1,
+   "v1_state": "correct",
+   "v2_state": "correct"
+  },
+  {
+   "label": "observation ledger",
+   "kind": "fault",
+   "n": 3,
+   "v1": 0,
+   "v2": 0,
+   "v1_state": "miss",
+   "v2_state": "miss"
+  }
+ ]
+}

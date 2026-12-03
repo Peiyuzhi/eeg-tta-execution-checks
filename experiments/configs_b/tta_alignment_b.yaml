@@ -1,0 +1,9 @@
+# Copy of eeg-otta configs/tta_alignment.yaml with the empty `source_run` filled in.
+# The repo is read-only; this copy lives under the Exp-B write root and is pinned in FROZEN_B.json.
+# source_run choice is PLAN_B's: the label_smoothing = 0.0 run. No other field is changed.
+source_run: "src-bcic2a_loso_2023-12-04_14-40-57"
+tta_method: "alignment"
+tta_config:
+  alignment: "euclidean"  # ["euclidean", "riemann"]
+  averaging_method: "equal"  # ["equal", "linear", "ema"]
+  buffer_length: 64

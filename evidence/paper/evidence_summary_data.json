@@ -1,0 +1,73 @@
+{
+  "fault_counts": [
+    {
+      "condition": "f1_pooled_reference",
+      "n": 76,
+      "execution_flagged": 76,
+      "constant_output_flagged": 21
+    },
+    {
+      "condition": "f2_missed_reset",
+      "n": 76,
+      "execution_flagged": 76,
+      "constant_output_flagged": 0
+    },
+    {
+      "condition": "f3_wrong_update_order",
+      "n": 76,
+      "execution_flagged": 76,
+      "constant_output_flagged": 0
+    },
+    {
+      "condition": "normal",
+      "n": 76,
+      "execution_flagged": 0,
+      "constant_output_flagged": 0
+    }
+  ],
+  "paired_effects": [
+    {
+      "kind": "training",
+      "backbone": "MDM",
+      "y": 3.0,
+      "median": 11.439511575381141,
+      "ci": [
+        6.547619047619048,
+        18.166525503482024
+      ],
+      "holm_p": 6.247445708140731e-05
+    },
+    {
+      "kind": "replay",
+      "backbone": "MDM",
+      "y": 1.08,
+      "median": 8.035714285714286,
+      "ci": [
+        0.742283079239601,
+        14.901538678712592
+      ]
+    },
+    {
+      "kind": "training",
+      "backbone": "TS",
+      "y": 2.34,
+      "median": 0.0,
+      "ci": [
+        -2.075098814229249,
+        2.075098814229249
+      ],
+      "holm_p": 1.0
+    },
+    {
+      "kind": "replay",
+      "backbone": "TS",
+      "y": 0.42000000000000004,
+      "median": 5.187747035573122,
+      "ci": [
+        2.87208262751741,
+        10.444899303594955
+      ]
+    }
+  ],
+  "units": "balanced-accuracy percentage points; runs for panel a"
+}

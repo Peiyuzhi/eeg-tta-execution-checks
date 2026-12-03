@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Fault-injection signatures. Bits denote pooled-substitution,
+reset/count and order checks; normal controls are 000.}
+\label{tab:criteria}
+\fontsize{9}{10.4}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.24\columnwidth}>{\raggedright\arraybackslash}p{0.57\columnwidth}c@{}}
+\toprule
+Fault & Evidence checked & Bits\\
+\midrule
+Pooled reference & Applied reference equals pooled source after cold start & 100\\
+Missed reset & Session-start counts and reset flags & 010\\
+Wrong order & Recorded order; count check also triggers & 011\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,18 @@
+{
+  "by_backbone": {
+    "mdm_lwf_riemann": {
+      "runs_compared": 608,
+      "trial_rows": 27246,
+      "mismatched_runs": 0,
+      "adjudication_mismatches": 0,
+      "mismatches": []
+    }
+  },
+  "combined": {
+    "runs_compared": 608,
+    "trial_rows": 27246,
+    "mismatched_runs": 0,
+    "adjudication_mismatches": 0
+  },
+  "incomplete_directories": []
+}

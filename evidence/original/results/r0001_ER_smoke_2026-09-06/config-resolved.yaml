@@ -1,0 +1,6 @@
+command: /Users/peiyu_zhi/venvs/mi-tta/bin/python -c 'from pathlib import Path; import sys; Path(sys.argv[1]).joinpath("metrics.json").write_text("{\"smoke\": true}\n")' "{OUT}"
+seed: 20260906
+
+# --- adapter-local resolved ---
+resolved_command: /Users/peiyu_zhi/venvs/mi-tta/bin/python -c 'from pathlib import Path; import sys; Path(sys.argv[1]).joinpath("metrics.json").write_text("{\"smoke\": true}\n")' "/Users/peiyu_zhi/Desktop/论文/ICASSP（2）/方向4_跨被试MI免校准TTA/experiments/results/r0001_ER_smoke_2026-09-06"
+out_dir: /Users/peiyu_zhi/Desktop/论文/ICASSP（2）/方向4_跨被试MI免校准TTA/experiments/results/r0001_ER_smoke_2026-09-06

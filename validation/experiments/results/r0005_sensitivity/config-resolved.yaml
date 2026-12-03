@@ -1,0 +1,6 @@
+command: /Users/peiyu_zhi/venvs/mi-tta/bin/python -B '/Users/peiyu_zhi/Desktop/ICASSP2027_六方向/_VALIDATION_2026-09-16/TTA/sensitivity.py' --out "{OUT}"
+seed: 20260916
+
+# --- adapter-local resolved ---
+resolved_command: /Users/peiyu_zhi/venvs/mi-tta/bin/python -B '/Users/peiyu_zhi/Desktop/ICASSP2027_六方向/_VALIDATION_2026-09-16/TTA/sensitivity.py' --out "/Users/peiyu_zhi/Desktop/ICASSP2027_六方向/_VALIDATION_2026-09-16/TTA/experiments/results/r0005_sensitivity"
+out_dir: /Users/peiyu_zhi/Desktop/ICASSP2027_六方向/_VALIDATION_2026-09-16/TTA/experiments/results/r0005_sensitivity

@@ -1,0 +1,16 @@
+{
+  "PLAN_A_checker_v2.md": "c27191864dffa448ff9171e4b564480fb6f8db1fb068fa875802120f095a0a1c",
+  "checker_v2.py": "4e3478fea5aaedb3dfa7b28c2625e504e701085467a390d1d1fe9937501a65be",
+  "sealed_runner.py": "fae620e82fc6ec60835be3108f1223f7f73895c8c5e36fe60ffa7eef59dfd641",
+  "../notes/DECLARED_CONTRACT_TTA_v2.md": "79ec5f2232a8ac7096faa70d3ca228760fdfee2cab19a3b85aa4439059b57fdc",
+  "known_conditions/cond_k01_normal.py": "4d314c02d07acf0d3a30288f72102d08d817d694813c5501aed1e7ec89cbdb88",
+  "known_conditions/cond_k02_pooled.py": "4d22b6a6d19e60992ff15e576608e4e4aefd11b9f3fa6d23556ccaf58c984c81",
+  "known_conditions/cond_k03_no_reset.py": "f3777cfca7d68f9a80216d2e2ca6353e520b60319e091cc690112866657f6940",
+  "known_conditions/cond_k04_observe_first.py": "dffbbe818196684c42c35585947d85de8dda0e70d5ff6b21734ba2c246ef8966",
+  "known_conditions/cond_k05_identity.py": "8373ee7e993fc2eef165fbfb7604cc5af1aa157ad9faa7e5f600efd1931c7f5b",
+  "known_conditions/cond_k06_partial_reset.py": "084d954af382c9143847ee959fdbcde7e6584cff3004fbcd6a5a57718cc0d2f6",
+  "known_conditions/cond_k07_legit_d1.py": "2977d6b4ce239fc586ab26f7a717d4d820aff3c284adf12c2f6902e0f51838fe",
+  "known_conditions/cond_k08_legit_identity_coldstart.py": "a9ac32fa1ea0d2e41ef134108f07ff6c81a62950e0612040cd5fcbcc37949e14",
+  "known_conditions/cond_k09_legit_continuous.py": "e65c8be803cc9a5bcdf51e0cba9133fce20025b10e0dddeab9f855d8c4bf9d4f",
+  "/Users/peiyu_zhi/Desktop/论文/ICASSP（2）/方向4_跨被试MI免校准TTA/paper/scripts/e1_fault_injection.py": "de4d64cd1ba81c3c21d30a901ac0b65e5e7a2388ff44e67f8d5b693e5547f73d"
+}

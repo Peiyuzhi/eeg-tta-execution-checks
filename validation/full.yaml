@@ -1,0 +1,2 @@
+command: /Users/peiyu_zhi/venvs/mi-tta/bin/python -B '/Users/peiyu_zhi/Desktop/ICASSP2027_六方向/_VALIDATION_2026-09-16/TTA/independent_validation.py' --out "{OUT}"
+seed: 20260916

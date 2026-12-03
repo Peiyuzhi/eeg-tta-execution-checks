@@ -1,0 +1,455 @@
+{
+  "evidence_level": "post hoc mechanism check on existing sealed conditions",
+  "frozen_at": "2026-12-03T14:13:27.572845+08:00",
+  "r5_sha256": "5b3e0c861cf47f14cb68c09b9f45423292da6957df6c07a884ffe9238bbd3d81",
+  "first_sealed_condition_at": "2026-12-03T14:13:41.305272+08:00",
+  "groups": {
+    "MDM 1–3 回归": {
+      "subjects": [
+        1,
+        2,
+        3
+      ],
+      "first_sealed_condition_at": "2026-12-03T14:13:41.305272+08:00",
+      "started_at": "2026-12-03T14:13:41.216904+08:00",
+      "ended_at": "2026-12-03T14:13:42.733714+08:00",
+      "metrics": "out/mdm/regression_1_3/metrics.json",
+      "families": {
+        "known:identity-reference": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 0,
+          "v2_plus_r5": 3
+        },
+        "known:missed-reset": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 3,
+          "v2_plus_r5": 3
+        },
+        "known:observe-first": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 3,
+          "v2_plus_r5": 3
+        },
+        "known:partial-reset": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 0,
+          "v2_plus_r5": 3
+        },
+        "known:pooled-substitution": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 0,
+          "v2_plus_r5": 3
+        },
+        "new:foreign-state-seed": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 3,
+          "v2_plus_r5": 3
+        },
+        "new:foreign-trial-injection": {
+          "runs": 3,
+          "v2": 0,
+          "r5": 3,
+          "v2_plus_r5": 3
+        },
+        "new:repeated-observation": {
+          "runs": 3,
+          "v2": 0,
+          "r5": 3,
+          "v2_plus_r5": 3
+        },
+        "new:scaled-reference": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 0,
+          "v2_plus_r5": 3
+        },
+        "new:stale-reference": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 0,
+          "v2_plus_r5": 3
+        },
+        "new:stream-omission": {
+          "runs": 3,
+          "v2": 0,
+          "r5": 3,
+          "v2_plus_r5": 3
+        }
+      },
+      "compliant": {
+        "runs": 15,
+        "v2": 0,
+        "r5": 0,
+        "v2_plus_r5": 0
+      },
+      "conditions": {
+        "cond_01_kappa": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 0,
+          "v2_plus_r5": 3
+        },
+        "cond_02_delta": {
+          "runs": 3,
+          "v2": 0,
+          "r5": 0,
+          "v2_plus_r5": 0
+        },
+        "cond_03_sigma": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 3,
+          "v2_plus_r5": 3
+        },
+        "cond_04_alpha": {
+          "runs": 3,
+          "v2": 0,
+          "r5": 0,
+          "v2_plus_r5": 0
+        },
+        "cond_05_upsilon": {
+          "runs": 3,
+          "v2": 0,
+          "r5": 3,
+          "v2_plus_r5": 3
+        },
+        "cond_06_theta": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 0,
+          "v2_plus_r5": 3
+        },
+        "cond_07_omicron": {
+          "runs": 3,
+          "v2": 0,
+          "r5": 0,
+          "v2_plus_r5": 0
+        },
+        "cond_08_beta": {
+          "runs": 3,
+          "v2": 0,
+          "r5": 3,
+          "v2_plus_r5": 3
+        },
+        "cond_09_rho": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 0,
+          "v2_plus_r5": 3
+        },
+        "cond_10_zeta": {
+          "runs": 3,
+          "v2": 0,
+          "r5": 0,
+          "v2_plus_r5": 0
+        },
+        "cond_11_lambda": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 0,
+          "v2_plus_r5": 3
+        },
+        "cond_12_psi": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 0,
+          "v2_plus_r5": 3
+        },
+        "cond_13_nu": {
+          "runs": 3,
+          "v2": 0,
+          "r5": 0,
+          "v2_plus_r5": 0
+        },
+        "cond_14_iota": {
+          "runs": 3,
+          "v2": 0,
+          "r5": 3,
+          "v2_plus_r5": 3
+        },
+        "cond_15_chi": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 3,
+          "v2_plus_r5": 3
+        },
+        "cond_16_tau": {
+          "runs": 3,
+          "v2": 3,
+          "r5": 3,
+          "v2_plus_r5": 3
+        }
+      }
+    },
+    "MDM 38 人": {
+      "subjects": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "first_sealed_condition_at": "2026-12-03T14:14:20.126823+08:00",
+      "started_at": "2026-12-03T14:14:20.062241+08:00",
+      "ended_at": "2026-12-03T14:14:37.915416+08:00",
+      "metrics": "out/mdm/metrics.json",
+      "families": {
+        "known:identity-reference": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 0,
+          "v2_plus_r5": 38
+        },
+        "known:missed-reset": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 38,
+          "v2_plus_r5": 38
+        },
+        "known:observe-first": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 38,
+          "v2_plus_r5": 38
+        },
+        "known:partial-reset": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 0,
+          "v2_plus_r5": 38
+        },
+        "known:pooled-substitution": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 0,
+          "v2_plus_r5": 38
+        },
+        "new:foreign-state-seed": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 38,
+          "v2_plus_r5": 38
+        },
+        "new:foreign-trial-injection": {
+          "runs": 38,
+          "v2": 0,
+          "r5": 38,
+          "v2_plus_r5": 38
+        },
+        "new:repeated-observation": {
+          "runs": 38,
+          "v2": 0,
+          "r5": 38,
+          "v2_plus_r5": 38
+        },
+        "new:scaled-reference": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 0,
+          "v2_plus_r5": 38
+        },
+        "new:stale-reference": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 0,
+          "v2_plus_r5": 38
+        },
+        "new:stream-omission": {
+          "runs": 38,
+          "v2": 0,
+          "r5": 38,
+          "v2_plus_r5": 38
+        }
+      },
+      "compliant": {
+        "runs": 190,
+        "v2": 0,
+        "r5": 0,
+        "v2_plus_r5": 0
+      },
+      "conditions": {
+        "cond_01_kappa": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 0,
+          "v2_plus_r5": 38
+        },
+        "cond_02_delta": {
+          "runs": 38,
+          "v2": 0,
+          "r5": 0,
+          "v2_plus_r5": 0
+        },
+        "cond_03_sigma": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 38,
+          "v2_plus_r5": 38
+        },
+        "cond_04_alpha": {
+          "runs": 38,
+          "v2": 0,
+          "r5": 0,
+          "v2_plus_r5": 0
+        },
+        "cond_05_upsilon": {
+          "runs": 38,
+          "v2": 0,
+          "r5": 38,
+          "v2_plus_r5": 38
+        },
+        "cond_06_theta": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 0,
+          "v2_plus_r5": 38
+        },
+        "cond_07_omicron": {
+          "runs": 38,
+          "v2": 0,
+          "r5": 0,
+          "v2_plus_r5": 0
+        },
+        "cond_08_beta": {
+          "runs": 38,
+          "v2": 0,
+          "r5": 38,
+          "v2_plus_r5": 38
+        },
+        "cond_09_rho": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 0,
+          "v2_plus_r5": 38
+        },
+        "cond_10_zeta": {
+          "runs": 38,
+          "v2": 0,
+          "r5": 0,
+          "v2_plus_r5": 0
+        },
+        "cond_11_lambda": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 0,
+          "v2_plus_r5": 38
+        },
+        "cond_12_psi": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 0,
+          "v2_plus_r5": 38
+        },
+        "cond_13_nu": {
+          "runs": 38,
+          "v2": 0,
+          "r5": 0,
+          "v2_plus_r5": 0
+        },
+        "cond_14_iota": {
+          "runs": 38,
+          "v2": 0,
+          "r5": 38,
+          "v2_plus_r5": 38
+        },
+        "cond_15_chi": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 38,
+          "v2_plus_r5": 38
+        },
+        "cond_16_tau": {
+          "runs": 38,
+          "v2": 38,
+          "r5": 38,
+          "v2_plus_r5": 38
+        }
+      }
+    }
+  },
+  "regression": {
+    "matched": true,
+    "compared": 48,
+    "fields": [
+      "v1",
+      "v2",
+      "n_changed_predictions_vs_archived_normal",
+      "n_predicted_trials"
+    ],
+    "archive_sha256": "cd2c6c96e8d7d82479bdded4c0c21e237607d04378c1ac018a0b7f2154a65729",
+    "differences": []
+  },
+  "independent_tally": {
+    "groups": {
+      "mdm": {
+        "runs": 608,
+        "verdict_mismatch_count": 0,
+        "detail_mismatch_count": 0,
+        "verdict_mismatches": [],
+        "detail_mismatches": []
+      },
+      "mdm/regression_1_3": {
+        "runs": 48,
+        "verdict_mismatch_count": 0,
+        "detail_mismatch_count": 0,
+        "verdict_mismatches": [],
+        "detail_mismatches": []
+      }
+    },
+    "runs": 656,
+    "verdict_mismatch_count": 0,
+    "detail_mismatch_count": 0
+  },
+  "ts_status": "anchor_mismatch",
+  "ts_anchors": [
+    {
+      "subject": 1,
+      "actual": "4afe848accd58a5302aa80a57b0027dbafc33ce4407ad7ce25cb36bdfa36e204",
+      "grid": "9ed0da4793739a77f7f6f78561d0593d88b3635d3d80186c7b2c1543be859e6d",
+      "r0004": [
+        "9ed0da4793739a77f7f6f78561d0593d88b3635d3d80186c7b2c1543be859e6d"
+      ],
+      "matched": false,
+      "seconds": 1.8834851249994244
+    }
+  ]
+}

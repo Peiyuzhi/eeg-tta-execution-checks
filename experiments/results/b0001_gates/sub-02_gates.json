@@ -1,0 +1,38 @@
+{
+  "subject": 2,
+  "source_run": "src-bcic2a_loso_2023-12-04_14-40-57",
+  "n_per_session": 72,
+  "sessions": [
+    "session_T",
+    "session_E"
+  ],
+  "n_trials": 144,
+  "load_seconds": 3.6033551692962646,
+  "G1_instrumentation_inert": {
+    "predicted_class_identical": true,
+    "probabilities_bit_identical": true,
+    "capture_off_probability_digest": "3b57aa4ba5c8cb735523642fff2976624e959fea29d918bb229b3eda62693474",
+    "capture_on_probability_digest": "3b57aa4ba5c8cb735523642fff2976624e959fea29d918bb229b3eda62693474",
+    "max_abs_difference": 0.0
+  },
+  "G2_self_consistency": {
+    "predicted_class_identical": true,
+    "probabilities_bit_identical": true,
+    "run1_probability_digest": "3b57aa4ba5c8cb735523642fff2976624e959fea29d918bb229b3eda62693474",
+    "run2_probability_digest": "3b57aa4ba5c8cb735523642fff2976624e959fea29d918bb229b3eda62693474",
+    "model_digest_run1": "23a09cd64cff4f216f4aace2a6e30ad0802630d9a4b8bca4c8e236758ec7548f",
+    "model_digest_run2": "23a09cd64cff4f216f4aace2a6e30ad0802630d9a4b8bca4c8e236758ec7548f"
+  },
+  "G3_capture_site": {
+    "method": "sys.settrace local trace on OnlineAlignment.align_data.__code__; R, R_op, x_aligned read from that frame at its return event",
+    "align_data_code_file": "/Users/peiyu_zhi/Desktop/论文/ICASSP（2）/方向4_跨被试MI免校准TTA/04_跨被试运动想象_TTA_免校准/02_小型撞车检索/sources/code/eeg-otta/eeg_otta/tta/alignment.py",
+    "align_data_firstlineno": 27,
+    "n_records_normal": 144,
+    "all_records_have_captured_R": true
+  },
+  "timing_seconds": {
+    "capture_off": 15.976395845413208,
+    "capture_on": 18.187364101409912,
+    "repeat": 16.10281991958618
+  }
+}

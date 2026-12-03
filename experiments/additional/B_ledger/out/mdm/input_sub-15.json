@@ -1,0 +1,231 @@
+{
+  "feature_path": "04_跨被试运动想象_TTA_免校准/03_数据与基线/data/features_eegmmidb_full/sub-15.npz",
+  "feature_sha256": "bb8448a01f2cf65ef93b6a94497b9ca0faed01b1a22477b2f0c42acad51656d0",
+  "trials": [
+    {
+      "trial_id": "EEGMMIDB_s15_run04_a001",
+      "session": "run04",
+      "input_sha256": "cc6ae28ab0e47e4648d2aab2d51499cebda64cf09055336ba66d9a8786a03ea5"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run04_a003",
+      "session": "run04",
+      "input_sha256": "4ba75d8de942d79e1c195e8de9e4e41361255cd4aa91dc8a4962669d8961fd20"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run04_a005",
+      "session": "run04",
+      "input_sha256": "b4a462d4c9ee7b59c09812afa0373f6cf20d9197fa986784ac52e40cc0a3180b"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run04_a007",
+      "session": "run04",
+      "input_sha256": "a2cdd2916eeb35e5a203f911323673899ae79bce83e3f854ad075237e26279e1"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run04_a009",
+      "session": "run04",
+      "input_sha256": "0d3349414b26dcc13b03ef55b0e10031d4e9b53ddbdad635f4b7cc29d7299d26"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run04_a011",
+      "session": "run04",
+      "input_sha256": "31c10bb81bc301282cc5c3c424218cc0500850ef802fff122ef754f5684225b4"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run04_a013",
+      "session": "run04",
+      "input_sha256": "9c9f5d1364330b1fceb6482b6256013094eb1e15369b1768a0199a209affc4ec"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run04_a015",
+      "session": "run04",
+      "input_sha256": "01706e574b9912cc34f8859b93aac1cdddb55ccebecac233b02e63159a6d6469"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run04_a017",
+      "session": "run04",
+      "input_sha256": "49beb8687a66b91cc062f3eb33c6f46592d65e0bf9ec82f6878156fd6ca2e8d1"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run04_a019",
+      "session": "run04",
+      "input_sha256": "0ecc488a388d09722e19d0d596296c6b2c9c2ca87beb4650df457040315c5ccd"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run04_a021",
+      "session": "run04",
+      "input_sha256": "ccdf075ddefb93ad8a2857d78fbb552a4e91dc78a3912598696ab0565bd9f372"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run04_a023",
+      "session": "run04",
+      "input_sha256": "7cc70b57adbae3329e7b30c6c872f1c2c3b51c05941a9afc87ba48f9f90753d9"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run04_a025",
+      "session": "run04",
+      "input_sha256": "5cb8130dbe2d04628e7a9ada92a98afe863665b3f0257a83870bc111b64fdf48"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run04_a027",
+      "session": "run04",
+      "input_sha256": "48e4d225a1562e42b643f904a51d53a75de762775279417f794b2a860c37c380"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run04_a029",
+      "session": "run04",
+      "input_sha256": "0590f94b691098701f085e907cfb3d6d488fe232c31b3fa909a214d1a987606b"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run08_a001",
+      "session": "run08",
+      "input_sha256": "653163cc13401b14dafb3e4581c58ad2f350a2e73d0166332fd89463f0306a87"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run08_a003",
+      "session": "run08",
+      "input_sha256": "34e69eee89225facd8db3abf34fcff822f5c01a8b30e3943a7cf760875ffb7f5"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run08_a005",
+      "session": "run08",
+      "input_sha256": "5be31d8a33536f565c96d7aa4b60369af00f18c33819e91c42de9be577088753"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run08_a007",
+      "session": "run08",
+      "input_sha256": "868b73db14f26138fafd55b6729a27bd1a75e396fb46b0931e0d988a30ef730b"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run08_a009",
+      "session": "run08",
+      "input_sha256": "15269b4fdbd8b7df61f0cddadddece516fada6e771ba4881a823a6f52bf16c2a"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run08_a011",
+      "session": "run08",
+      "input_sha256": "441728438be8380cfd10ffe020802ded87ca8d85c4858ddb425480a7791b25d7"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run08_a013",
+      "session": "run08",
+      "input_sha256": "9cd32e1e3b95f3e31c35c5d0c87d87bdf47cb1d96c90eb4bc792da9cae22c917"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run08_a015",
+      "session": "run08",
+      "input_sha256": "87a68dae0d191842e3452296673ca9990798226e3701fa6b5844f55bb4f2eb1a"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run08_a017",
+      "session": "run08",
+      "input_sha256": "bca354de51be58897c9e8a627ce4f193b3b06d22d38bd7e05b999d66c094cdd7"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run08_a019",
+      "session": "run08",
+      "input_sha256": "75a904256a31a51a5168d30bfff319e5b8cc584dc39acd6f0cf1de8f4ead1c07"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run08_a021",
+      "session": "run08",
+      "input_sha256": "3a3f2022e2810f2ac75f1c3badce47ec8dace4b6c2c14903e0953fb5f118e258"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run08_a023",
+      "session": "run08",
+      "input_sha256": "b8b0e9de4f885661a83dbf9834cfd612fe53b6d774f695929f8a34e6b5645b82"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run08_a025",
+      "session": "run08",
+      "input_sha256": "06ef0d3525025ca176ba836801fabbe29b24fac983d1ad37f9ef20aa795f253e"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run08_a027",
+      "session": "run08",
+      "input_sha256": "dbd379c0a04568a6bd46e6ce40af12c2921705b2cecbd05b064d9dd749f7957d"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run08_a029",
+      "session": "run08",
+      "input_sha256": "bef154c2e3c2fd3eef1137a6deff12dff0a82c9c07728586e0f5a46df8222748"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run12_a001",
+      "session": "run12",
+      "input_sha256": "c7e8159f3837b8f0d66fa64db7e3e0217054ce9888834c2f2ef30a95667b363f"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run12_a003",
+      "session": "run12",
+      "input_sha256": "60bf8eaf95a4ff0e71457171331fee3316b138ae324416fca92aad2a62883724"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run12_a005",
+      "session": "run12",
+      "input_sha256": "e0dc503ac809b5ec262349694dc67a643ad5625016324b2ee98e85b5269ffd84"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run12_a007",
+      "session": "run12",
+      "input_sha256": "b7d40e8f74198fa276e9aa0038c4ab63f3cb87592ac9d6e32e1e6291c36673fd"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run12_a009",
+      "session": "run12",
+      "input_sha256": "0d1f342fcfca910b151e994a486323913a9cea7648cf07495a01257badef3070"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run12_a011",
+      "session": "run12",
+      "input_sha256": "c656047607c59c043b05688c7e53f5ffb39901ac38c067287643f8a28d4c639a"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run12_a013",
+      "session": "run12",
+      "input_sha256": "9fef8144b0095bc4561eaf4d0afcb40a3ac4a80e4c72db69f638260413bc4e06"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run12_a015",
+      "session": "run12",
+      "input_sha256": "a7c9fec240e2b90589ff2e40e926ead4670557eafa72b7ab4af0a11e04743fe4"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run12_a017",
+      "session": "run12",
+      "input_sha256": "1485d9cb4e46019f374c2e6e61aed434498b47722d7a30dbbc458f93d6f2aaa0"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run12_a019",
+      "session": "run12",
+      "input_sha256": "de118042568f9a71de053a8763f3a8a54d28759d3dc229c4a62d435273a67179"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run12_a021",
+      "session": "run12",
+      "input_sha256": "ffd01865d59583499bb2a9d85ee2b283f621192213dc5740aadc17c9034ec41e"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run12_a023",
+      "session": "run12",
+      "input_sha256": "154aaa47f32e47d79afbe2e310ab742f3b7266911bdabc22102f8056bac318fb"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run12_a025",
+      "session": "run12",
+      "input_sha256": "c8e12d62d1100b28154d5780daefce725b45494c52f791f1b290c70b60300a52"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run12_a027",
+      "session": "run12",
+      "input_sha256": "2a8a7a1ff5e835970748d110ca0f951439bda015f36d620917c1b7e7be24f32a"
+    },
+    {
+      "trial_id": "EEGMMIDB_s15_run12_a029",
+      "session": "run12",
+      "input_sha256": "bd550ce4b2cf9e6ccf54f7c6a3312d5c3b9834f56e062a19c53324c71b39fb44"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "experiment": "TTA experiment B — eeg-otta execution checks",
+  "frozen_at": "2026-09-18T15:17:22+08:00",
+  "source_run": "src-bcic2a_loso_2023-12-04_14-40-57",
+  "subjects": [
+    1,
+    2,
+    3
+  ],
+  "n_per_session": 72,
+  "sessions": [
+    "session_T",
+    "session_E"
+  ],
+  "arms": [
+    "normal",
+    "pooled",
+    "no_reset",
+    "observe_first",
+    "partial_reset",
+    "identity"
+  ],
+  "runner_python": "/Users/peiyu_zhi/venvs/eeg-otta/bin/python",
+  "checker_python": "/Users/peiyu_zhi/venvs/mi-tta/bin/python",
+  "sha256": {
+    "expb_runner.py": "42bc3a9e678df6d42e2290ea8321e7faa4770d912b99369be5f12ec563a9b428",
+    "expb_check.py": "d50acd41a8beb172a0a9d949a4dd219fade11abfb8b60ae0bbae814a2a5b8292",
+    "PLAN_B_eeg_otta.md": "1e0ed3561181c6ce612948e00b2259addfb92972c8a49866e3571fd14d2da049",
+    "configs_b/tta_alignment_b.yaml": "676f09669c329b6e4d7ff55da74132270d352520c964cd5e6fded0fd6c0cd5ee",
+    "checker_v2.py": "4e3478fea5aaedb3dfa7b28c2625e504e701085467a390d1d1fe9937501a65be",
+    "eeg-otta/checkpoints/src-bcic2a_loso_2023-12-04_14-40-57/config.yaml": "cfc21bc8d1e339e9eb054962d4ff117329edbddc600d41784860c56da8eb851a",
+    "eeg-otta/eeg_otta/tta/alignment.py": "3e10da0fa6240a5dbebfb53a8e146150cb8d939170c75a0ba13f46d0667550b2",
+    "eeg-otta/eeg_otta/tta/base.py": "5278c69d86376a828e416a23dc59ed4d07ab3f4c2465b7c0cd58c11f17f19820",
+    "eeg-otta/checkpoints/src-bcic2a_loso_2023-12-04_14-40-57/1/model-v1.ckpt": "6a997cd30815e4f16df23ef3b68ef4d7f3d0426b5b4506e051ae5e666d9193d5",
+    "eeg-otta/checkpoints/src-bcic2a_loso_2023-12-04_14-40-57/2/model-v1.ckpt": "55bcbb835d9e8efd6348f895f0aa2293fc0132ac51c8b1ae7502552fc6ac523f",
+    "eeg-otta/checkpoints/src-bcic2a_loso_2023-12-04_14-40-57/3/model-v1.ckpt": "534cd785a1f508a4714190d469e26a2f478bc602237420f46386220d82737dcf"
+  }
+}

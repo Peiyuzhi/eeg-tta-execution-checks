@@ -1,0 +1,94 @@
+--- sealed_runner.py
++++ runner_38.py
+@@ -18,13 +18,22 @@
+ from scipy.linalg import eigh
+ 
+ HERE = Path(__file__).resolve().parent
+-sys.path.insert(0, str(HERE))
++EXPERIMENTS = HERE.parents[3] / 'experiments'
++ORIGINAL_SCRIPTS = (
++    HERE.parents[5] / '07_原始研究与写作工作区' / 'ICASSP（2）'
++    / '方向4_跨被试MI免校准TTA' / 'paper/scripts'
++)
++# 先从迁移后的路径导入原 v1，再加载未改动的 v2。
++sys.path[:0] = [str(ORIGINAL_SCRIPTS), str(EXPERIMENTS)]
++import e1_fault_injection  # noqa: E402
++
++assert Path(e1_fault_injection.__file__).resolve() == ORIGINAL_SCRIPTS / 'e1_fault_injection.py'
+ import checker_v2 as cv2  # noqa: E402
+ 
+ original = cv2.original
+ STUDY = original.STUDY
+ ARCHIVE = original.ROOT / 'experiments/results/r0004_E1_full_2026-09-07/predictions'
+-SUBJECTS = (1, 2, 3)
++SUBJECTS = tuple(range(1, 39))
+ 
+ 
+ def sha(path: Path) -> str:
+@@ -151,27 +160,37 @@
+     return np.asarray(probabilities), rows
+ 
+ 
+-def run(conditions_dir: Path, out: Path) -> None:
++def run(conditions_dir: Path, out: Path, backbone: str, subjects: tuple[int, ...]) -> None:
+     """Run every sealed condition on every subject and commit both checkers' verdicts."""
+     provenance = original.check_inputs()
+     files = sorted(conditions_dir.glob('cond_*.py'))
+     if not files:
+         raise SystemExit(f'no sealed conditions in {conditions_dir}')
+     rows = []
+-    for subject in SUBJECTS:
++    for subject in subjects:
+         stream = original.load_feature_stream(
+             STUDY / f'data/features_eegmmidb_full/sub-{subject:02d}.npz')
+         assert stream.x.shape == (45, 22, 480)
+-        bundle = original.load_source_model(
+-            STUDY / f'artifacts/checkpoints/eegfull_per-subject_target-{subject:02d}.joblib')
++        archived = [json.loads(line) for line in
++                    (ARCHIVE / f'sub-{subject:02d}_{backbone}_normal.jsonl')
++                    .read_text().splitlines()]
++        if backbone == original.BACKBONES[0]:
++            bundle = original.load_source_model(
++                STUDY / f'artifacts/checkpoints/eegfull_per-subject_target-{subject:02d}.joblib')
++            predictor = original.FrozenMDMPredictor(bundle)
++        else:
++            # r0004 由同一套源数据重建切空间模型，用归档摘要确认是同一个模型。
++            bundle = original.train_tangent_space_model(
++                STUDY / 'data/features_eegmmidb_full', STUDY / 'data/labels_eegmmidb_full',
++                subject, 20260716, 'per-subject', subject_pool=SUBJECTS)
++            predictor = original.FrozenTangentSpacePredictor(bundle)
++            assert tuple(bundle.source_subjects) == tuple(s for s in SUBJECTS if s != subject)
++            if {row['predictor_digest'] for row in archived} != {predictor.state_digest}:
++                raise ValueError(f'archived predictor digest mismatch: {backbone} sub-{subject:02d}')
+         assert bundle.outer_target == subject and bundle.alignment == 'per-subject'
+-        predictor = original.FrozenMDMPredictor(bundle)
+         model_digest = predictor.state_digest
+         pooled = np.asarray(bundle.source_reference, dtype=np.float64)
+         pooled_digest = original.array_digest(pooled)
+-        archived = [json.loads(line) for line in
+-                    (ARCHIVE / f'sub-{subject:02d}_mdm_lwf_riemann_normal.jsonl')
+-                    .read_text().splitlines()]
+         baseline = np.asarray([r['prediction'] for r in archived])
+         foreign = original.load_feature_stream(
+             STUDY / f'data/features_eegmmidb_full/sub-{(subject % 3) + 10:02d}.npz')
+@@ -208,7 +227,7 @@
+                'evidence_level': 'exploratory; internally isolated condition authoring, '
+                                  'not a human-sealed blind test',
+                'checker_version': cv2.CHECKER_VERSION, 'provenance': provenance,
+-               'subjects': list(SUBJECTS), 'n_conditions': len(files), 'per_run': rows}
++               'subjects': list(subjects), 'n_conditions': len(files), 'per_run': rows}
+     with (out / 'metrics.json').open('x') as handle:
+         json.dump(payload, handle, indent=2, ensure_ascii=False, allow_nan=False)
+         handle.write('\n')
+@@ -218,6 +237,10 @@
+     parser = argparse.ArgumentParser()
+     parser.add_argument('--conditions', type=Path, required=True)
+     parser.add_argument('--out', type=Path, required=True)
++    parser.add_argument('--backbone', choices=original.BACKBONES, required=True)
++    parser.add_argument('--anchor', action='store_true')
+     args = parser.parse_args()
++    if args.anchor and args.backbone != original.BACKBONES[0]:
++        parser.error('--anchor requires MDM')
+     args.out.mkdir(parents=True, exist_ok=True)
+-    run(args.conditions, args.out)
++    run(args.conditions, args.out, args.backbone, (1, 2, 3) if args.anchor else SUBJECTS)

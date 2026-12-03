@@ -1,0 +1,303 @@
+{
+  "run_id": "rb-A-001",
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "family_key_source": [
+    "SEALED_UNSEAL_KEY.md",
+    "unseal_analysis.py:KEY",
+    "results/a0003_sealed/family_summary.json"
+  ],
+  "by_backbone": {
+    "mdm_lwf_riemann": {
+      "n_runs": 608,
+      "families": {
+        "new:scaled-reference": {
+          "group": "reference",
+          "compliant": false,
+          "runs": 38,
+          "v1": 0,
+          "v2": 38
+        },
+        "faithful": {
+          "group": "compliant",
+          "compliant": true,
+          "runs": 76,
+          "v1": 0,
+          "v2": 0
+        },
+        "known:missed-reset": {
+          "group": "boundary",
+          "compliant": false,
+          "runs": 38,
+          "v1": 38,
+          "v2": 38
+        },
+        "legitimate:D1": {
+          "group": "compliant",
+          "compliant": true,
+          "runs": 38,
+          "v1": 38,
+          "v2": 0
+        },
+        "new:repeated-observation": {
+          "group": "ledger",
+          "compliant": false,
+          "runs": 38,
+          "v1": 0,
+          "v2": 0
+        },
+        "known:identity-reference": {
+          "group": "reference",
+          "compliant": false,
+          "runs": 38,
+          "v1": 0,
+          "v2": 38
+        },
+        "new:foreign-trial-injection": {
+          "group": "ledger",
+          "compliant": false,
+          "runs": 38,
+          "v1": 0,
+          "v2": 0
+        },
+        "known:partial-reset": {
+          "group": "boundary",
+          "compliant": false,
+          "runs": 38,
+          "v1": 0,
+          "v2": 38
+        },
+        "legitimate:identity-cold": {
+          "group": "compliant",
+          "compliant": true,
+          "runs": 38,
+          "v1": 0,
+          "v2": 0
+        },
+        "new:stale-reference": {
+          "group": "reference",
+          "compliant": false,
+          "runs": 38,
+          "v1": 38,
+          "v2": 38
+        },
+        "known:pooled-substitution": {
+          "group": "reference",
+          "compliant": false,
+          "runs": 38,
+          "v1": 38,
+          "v2": 38
+        },
+        "legitimate:continuous": {
+          "group": "compliant",
+          "compliant": true,
+          "runs": 38,
+          "v1": 38,
+          "v2": 0
+        },
+        "new:stream-omission": {
+          "group": "ledger",
+          "compliant": false,
+          "runs": 38,
+          "v1": 0,
+          "v2": 0
+        },
+        "known:observe-first": {
+          "group": "order",
+          "compliant": false,
+          "runs": 38,
+          "v1": 38,
+          "v2": 38
+        },
+        "new:foreign-state-seed": {
+          "group": "boundary",
+          "compliant": false,
+          "runs": 38,
+          "v1": 38,
+          "v2": 38
+        }
+      },
+      "fault_families_detected_on_all_runs": {
+        "total": 11,
+        "v1": 5,
+        "v2": 8
+      },
+      "fault_runs": {
+        "total": 418,
+        "v1": 190,
+        "v2": 304
+      },
+      "compliant_false_alarms": {
+        "total": 190,
+        "v1": 76,
+        "v2": 0
+      }
+    }
+  },
+  "combined": {
+    "n_runs": 608,
+    "families": {
+      "new:scaled-reference": {
+        "group": "reference",
+        "compliant": false,
+        "runs": 38,
+        "v1": 0,
+        "v2": 38
+      },
+      "faithful": {
+        "group": "compliant",
+        "compliant": true,
+        "runs": 76,
+        "v1": 0,
+        "v2": 0
+      },
+      "known:missed-reset": {
+        "group": "boundary",
+        "compliant": false,
+        "runs": 38,
+        "v1": 38,
+        "v2": 38
+      },
+      "legitimate:D1": {
+        "group": "compliant",
+        "compliant": true,
+        "runs": 38,
+        "v1": 38,
+        "v2": 0
+      },
+      "new:repeated-observation": {
+        "group": "ledger",
+        "compliant": false,
+        "runs": 38,
+        "v1": 0,
+        "v2": 0
+      },
+      "known:identity-reference": {
+        "group": "reference",
+        "compliant": false,
+        "runs": 38,
+        "v1": 0,
+        "v2": 38
+      },
+      "new:foreign-trial-injection": {
+        "group": "ledger",
+        "compliant": false,
+        "runs": 38,
+        "v1": 0,
+        "v2": 0
+      },
+      "known:partial-reset": {
+        "group": "boundary",
+        "compliant": false,
+        "runs": 38,
+        "v1": 0,
+        "v2": 38
+      },
+      "legitimate:identity-cold": {
+        "group": "compliant",
+        "compliant": true,
+        "runs": 38,
+        "v1": 0,
+        "v2": 0
+      },
+      "new:stale-reference": {
+        "group": "reference",
+        "compliant": false,
+        "runs": 38,
+        "v1": 38,
+        "v2": 38
+      },
+      "known:pooled-substitution": {
+        "group": "reference",
+        "compliant": false,
+        "runs": 38,
+        "v1": 38,
+        "v2": 38
+      },
+      "legitimate:continuous": {
+        "group": "compliant",
+        "compliant": true,
+        "runs": 38,
+        "v1": 38,
+        "v2": 0
+      },
+      "new:stream-omission": {
+        "group": "ledger",
+        "compliant": false,
+        "runs": 38,
+        "v1": 0,
+        "v2": 0
+      },
+      "known:observe-first": {
+        "group": "order",
+        "compliant": false,
+        "runs": 38,
+        "v1": 38,
+        "v2": 38
+      },
+      "new:foreign-state-seed": {
+        "group": "boundary",
+        "compliant": false,
+        "runs": 38,
+        "v1": 38,
+        "v2": 38
+      }
+    },
+    "fault_families_detected_on_all_runs": {
+      "total": 11,
+      "v1": 5,
+      "v2": 8
+    },
+    "fault_runs": {
+      "total": 418,
+      "v1": 190,
+      "v2": 304
+    },
+    "compliant_false_alarms": {
+      "total": 190,
+      "v1": 76,
+      "v2": 0
+    }
+  },
+  "incomplete_backbones": [
+    "tangentspace_logreg"
+  ]
+}

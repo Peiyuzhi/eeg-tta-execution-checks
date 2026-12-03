@@ -1,0 +1,8 @@
+{
+  "frozen_at": "2026-12-03T14:13:27.572845+08:00",
+  "sha256": {
+    "checker_v3_ledger.py": "5b3e0c861cf47f14cb68c09b9f45423292da6957df6c07a884ffe9238bbd3d81",
+    "R5_spec.md": "ebab284bcf7c67d8662aac4e6ea1b6c6b47ca196a89ecc8acdf3c806b80f1aca",
+    "runner_ledger.py": "4a906d07c8fae29b00f5b0359ebc1dd4fdcda9cf63266e7fc5f61a51d197871a"
+  }
+}
